@@ -1,3 +1,7 @@
+html {
+  color-scheme: light dark;
+}
+
 div.ltx_page_main {
    width: 800px;
    margin-left: auto;
